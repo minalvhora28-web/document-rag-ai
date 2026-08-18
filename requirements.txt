@@ -1,0 +1,9 @@
+streamlit
+pypdf
+langchain-text-splitters
+sentence-transformers
+scikit-learn
+PyMuPDF
+easyocr
+numpy
+ollama
