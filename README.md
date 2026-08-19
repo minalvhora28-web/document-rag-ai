@@ -2,7 +2,7 @@
 
 AI-powered document question answering application using RAG.
 
-\# 📄 Document RAG AI
+\#  Document RAG AI
 
 
 
@@ -14,13 +14,13 @@ The application supports both:
 
 
 
-\- 📄 Normal text-based PDFs
+\-  Normal text-based PDFs
 
-\- 🖼️ Image-based or scanned PDFs using OCR
+\- Image-based or scanned PDFs using OCR
 
 
 
-\## 🚀 Features
+\## Features
 
 
 
@@ -42,7 +42,7 @@ The application supports both:
 
 
 
-\## 🧠 How It Works
+\## How It Works
 
 
 
